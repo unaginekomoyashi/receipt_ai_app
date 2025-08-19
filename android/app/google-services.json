@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940058867637",
+    "project_id": "sonic-terrain-468408-g8",
+    "storage_bucket": "sonic-terrain-468408-g8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940058867637:android:e11f1d06ceb222a7658bfc",
+        "android_client_info": {
+          "package_name": "com.example.receipt_ai_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuS1tttIHgxXPTn2j3IFlQU6jkdAzynW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

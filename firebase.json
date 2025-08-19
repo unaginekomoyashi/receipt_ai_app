@@ -1,0 +1,39 @@
+{
+    "functions": [
+      {
+        "source": "functions",
+        "codebase": "default",
+        "ignore": [
+          "venv",
+          ".git",
+          "firebase-debug.log",
+          "firebase-debug.*.log",
+          "*.local"
+        ],
+        "runtime": "python312"
+      }
+    ],
+    "flutter": {
+      "platforms": {
+        "android": {
+          "default": {
+            "projectId": "sonic-terrain-468408-g8",
+            "appId": "1:940058867637:android:e11f1d06ceb222a7658bfc",
+            "fileOutput": "android/app/google-services.json"
+          }
+        },
+        "dart": {
+          "lib/firebase_options.dart": {
+            "projectId": "sonic-terrain-468408-g8",
+            "configurations": {
+              "android": "1:940058867637:android:e11f1d06ceb222a7658bfc",
+              "ios": "1:940058867637:ios:4efa4eb79ee6d3cf658bfc",
+              "macos": "1:940058867637:ios:4efa4eb79ee6d3cf658bfc",
+              "web": "1:940058867637:web:31d695a90044adca658bfc",
+              "windows": "1:940058867637:web:755bd3b41a0e511e658bfc"
+            }
+          }
+        }
+      }
+    }
+  }
