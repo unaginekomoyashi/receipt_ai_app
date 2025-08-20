@@ -1,4 +1,6 @@
 # Miscellaneous
+# Firebase and Google Services config files
+/android/app/google-services.json
 *.class
 *.log
 *.pyc
